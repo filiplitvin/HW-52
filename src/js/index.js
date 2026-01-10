@@ -10,11 +10,11 @@ if (one && two) {
 }
 
 // task 2
-const numberOne = 4;
+const numberOne = 3;
 const numberTwo = 7;
 if (numberOne + numberTwo > 10) {
   console.log("Сума більша за 10");
-} else if (numberOne + numberTwo < 10) {
+} else {
   console.log("Сума менша або дорівнює 10");
 }
 //task 3
@@ -49,7 +49,12 @@ console.log(isUserEmailHavePoint);
 const isUserPasswordValid = userPassword.length >= 6;
 console.log(isUserPasswordValid);
 
-if (isUserNameValid && isUserEmailValid && isUserPasswordValid === true) {
+if (
+  isUserNameValid &&
+  isUserEmailHaveAt &&
+  isUserEmailHavePoint &&
+  isUserPasswordValid
+) {
   console.log("Перенаправлення на іншу сторінку");
 } else {
   console.log("Помилка: неправильне заповнення");
